@@ -1,0 +1,441 @@
+<!DOCTYPE HTML>
+<!--
+	Miniport by HTML5 UP
+	Free for personal and commercial use under the CCA 3.0 license
+	https://html5up.net/license
+-->
+<html>
+	<head>
+		<title>Anaïs Ribeiro - Portfolio</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/personnalisation.css" />
+<style>
+/* Cartes Portfolio et SAE */
+.grille-cartes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; }
+.grille-cartes > div { display: flex; min-width: 0; }
+.grille-cartes .carte { display: flex; flex-direction: column; width: 100%; overflow: hidden; background: #fff; border: 1px solid rgba(200,143,155,0.2); border-radius: 22px; box-shadow: 0 15px 45px rgba(83,43,57,0.08); text-align: center; transition: transform 0.4s ease, box-shadow 0.4s ease; }
+
+/* Cadre fixe : l'image ne peut pas en sortir */
+.grille-cartes .carte-photo { display: block; position: relative; flex: 0 0 auto; width: 100%; height: 230px; overflow: hidden; border: 0; }
+.grille-cartes .carte-photo img { position: absolute !important; top: 0 !important; left: 0 !important; width: 100% !important; height: 100% !important; min-width: 0 !important; min-height: 0 !important; max-width: none !important; max-height: none !important; margin: 0 !important; padding: 0 !important; object-fit: cover !important; object-position: top center !important; transition: transform 0.6s ease; }
+
+.grille-cartes .carte h3 { position: static; margin: 0; padding: 22px 20px 10px; line-height: 1.4; }
+.grille-cartes .carte h3 a { color: #633b47; text-decoration: none; border: 0; }
+.grille-cartes .carte p { margin: 0; padding: 0 20px 25px; font-size: 0.95em; line-height: 1.8; }
+
+/* Survol */
+.grille-cartes .carte:hover { transform: translateY(-10px); box-shadow: 0 18px 35px rgba(200,143,155,0.45); border-color: #c88f9b; }
+.grille-cartes .carte:hover .carte-photo img { transform: scale(1.07); }
+
+.grille-cartes > div:nth-child(7):last-child { grid-column: 2; }
+
+@media screen and (max-width: 980px) {
+    .grille-cartes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grille-cartes > div:nth-child(7):last-child { grid-column: auto; }
+}
+@media screen and (max-width: 736px) {
+    .grille-cartes { grid-template-columns: minmax(0, 1fr); }
+    .grille-cartes .carte-photo { height: 200px; }
+}
+/* Photo de présentation sur téléphone */
+@media screen and (max-width: 736px) {
+    #top .image.fit { display: block !important; position: static !important; width: 100% !important; height: auto !important; margin: 0 0 30px !important; overflow: visible !important; }
+    #top .image.fit img { display: block !important; position: static !important; box-sizing: border-box !important; width: 100% !important; max-width: 230px !important; height: auto !important; max-height: none !important; margin: 0 auto !important; transform: none !important; }
+    #top h1 { position: static !important; margin-top: 0 !important; }
+}
+</style>
+	</head>
+	<body class="is-preload">
+
+		<!-- Nav -->
+			<nav id="nav">
+				<ul class="container">
+					<li><a href="#top">Accueil</a></li>
+					<li><a href="#work">Mes compétences</a></li>
+					<li><a href="#portfolio">Portfolio</a></li>
+					 <li><a href="#sae">SAE</a></li>
+					<li><a href="#voyages">Voyages</a></li>
+					<li><a href="#contact">Contact</a></li>
+				</ul>
+			</nav>
+
+		<!-- Home -->
+			<article id="top" class="wrapper style1">
+				<div class="container">
+					<div class="row">
+						<div class="col-4 col-5-large col-12-medium">
+							<span class="image fit"><img src="images/pic00.jpg" alt="Photo de présentation d'Anaïs Ribeiro" /></span>
+						</div>
+						<div class="col-8 col-7-large col-12-medium">
+							<header>
+								<h1>Je suis <strong>Anaïs Ribeiro</strong>.</h1>
+							</header>
+							<p>
+								Bonjour! Je suis actuellement en deuxième année de BUT Techniques de Commercialisation à l'IUT Montpellier-Sète, dans le parcours MDEE (Marketing Digital, E-business et Entrepreneuriat).
+								Au cours de mes études, je développe mes compétences en marketing, communication digitale et gestion de projet.
+								Après mon BUT2, j'aimerais partir en Erasmus durant ma 3ème année afin de découvrir une nouvelle culture et améliorer mon anglais, puis poursuivre mes études en master dans le domaine du marketing.
+								Voici le lien vers le site de mon université :
+								<a href="https://iut-montpellier-sete.edu.umontpellier.fr/" target="_blank">IUT Montpellier-Sète</a>.
+							</p>
+							<a href="#work" class="button large scrolly">Découvrir mes compétences</a>
+						</div>
+					</div>
+				</div>
+			</article>
+            <section>     
+<h2 style="text-align:center;">Voici mon parcours en vidéo</h2>
+  <video controls playsinline preload="metadata" poster="poster.jpg"
+         style="width:100%; max-width:960px; height:auto; display:block; margin:auto;">
+    <source src="video-portfolio-anais.mp4" type="video/mp4">
+    Votre navigateur ne lit pas la vidéo.
+    <a href="video-portfolio-anais.mp4">Télécharger la vidéo</a>
+  </video>
+</section>
+
+		<!-- Work -->
+			<article id="work" class="wrapper style2">
+				<div class="container">
+					<header>
+						<h2>Mes compétences</h2>
+						<p>Les compétences que je développe au cours de mes études</p>
+					</header>
+					<div class="row aln-center">
+						<div class="col-4 col-6-medium col-12-small">
+							<section class="box style1">
+								<span class="icon featured fa-comments"></span>
+								<h3>Communication</h3>
+								<p>Création de contenus, communication digitale et adaptation des messages à différents publics.</p>
+							</section>
+						</div>
+						<div class="col-4 col-6-medium col-12-small">
+							<section class="box style1">
+								<span class="icon solid featured fa-camera-retro"></span>
+								<h3>Création digitale</h3>
+								<p>Utilisation d'outils numériques comme Canva, Excel et GIMP pour réaliser différents supports.</p>
+							</section>
+						</div>
+						<div class="col-4 col-6-medium col-12-small">
+							<section class="box style1">
+								<span class="icon featured fa-thumbs-up"></span>
+								<h3>Gestion de projet</h3>
+								<p>Organisation, travail en équipe, recherche d'idées et participation à des projets universitaires.</p>
+							</section>
+						</div>
+					</div>
+					<footer>
+						<p>Retrouvez également mes documents professionnels :</p>
+						<p>
+							<a href="documents/CV.pdf" target="_blank">Consulter mon CV</a>
+							&nbsp; | &nbsp;
+							<a href="documents/LM.pdf" target="_blank">Consulter ma lettre de motivation</a>
+						</p>
+						<a href="#portfolio" class="button large scrolly">Découvrir mes projets</a>
+					</footer>
+				</div>
+			</article>
+
+		<!-- Portfolio -->
+			<article id="portfolio" class="wrapper style3">
+				<div class="container">
+					<header>
+						<h2>Mon Portfolio</h2>
+						<p>Découvrez quelques projets réalisés durant mes études et mes expériences personnelles.</p>
+					</header>
+					<div class="grille-cartes">
+						<div>
+							<article class="carte">
+								<a href="images/pic05.jpg" target="_blank" class="carte-photo"><img src="images/pic05.jpg" alt="Projet SAE" /></a>
+								<h3><a href="images/pic05.jpg" target="_blank">Projets SAE</a></h3>
+								<p>Participation à des situations d'apprentissage et d'évaluation dans le cadre de mon BUT Techniques de Commercialisation.</p>
+							</article>
+						</div>
+						<div>
+							<article class="carte">
+								<a href="images/pic02.jpg" target="_blank" class="carte-photo"><img src="images/pic02.jpg" alt="Projet Canva" /></a>
+								<h3><a href="images/pic02.jpg" target="_blank">Projet Canva</a></h3>
+								<p>Création de supports visuels et de contenus graphiques adaptés à une communication digitale.</p>
+							</article>
+						</div>
+						<div>
+							<article class="carte">
+								<a href="images/pic06.jpg" target="_blank" class="carte-photo"><img src="images/pic06.jpg" alt="Expériences et projets personnels" /></a>
+								<h3><a href="images/pic06.jpg" target="_blank">Expériences et projets</a></h3>
+								<p>Organisation d’un séjour à Amsterdam et Rotterdam du 18 au 23 décembre 2026 avec trois amies :
+                                préparation de l’itinéraire, recherche des activités comparaison des prix et création d’un budget prévisionnel.</p>
+							</article>
+						</div>
+						<!-- STAGE IMMOBILIER -->
+                         <div>
+                        <article class="carte">
+                       <a href="images/nemausa.jpg" target="_blank" class="carte-photo">
+                        <img src="images/nemausa.jpg" alt="Nemausa Immobilier à Générac" />
+                       </a>
+                       <h3>Stage en agence immobilière</h3>
+                       <p>
+                 Réalisation d'un stage en décembre 2025 chez Nemausa Immobilier
+                 à Générac, dans le cadre de ma première année de BUT Techniques
+               de Commercialisation. Découverte du secteur immobilier,
+               prospection commerciale, participation aux visites de biens
+               et accompagnement des activités de l'agence.
+                           </p>
+                              </article>
+                               </div>
+						<div>
+							<article class="carte">
+								<a href="images/pic04.jpg" target="_blank" class="carte-photo"><img src="images/pic04.jpg" alt="Projet web HTML CSS" /></a>
+								<h3><a href="images/pic04.jpg" target="_blank">Projet HTML / CSS</a></h3>
+								<p>Création de mon site vitrine à partir d'un template HTML5 UP et personnalisation de son contenu.</p>
+							</article>
+						</div>
+						<div>
+							<article class="carte">
+								<a href="images/pic01.jpg" target="_blank" class="carte-photo"><img src="images/pic01.jpg" alt="Projet Excel" /></a>
+								<h3><a href="images/pic01.jpg" target="_blank">Projet Excel</a></h3>
+								<p>Utilisation d'Excel pour organiser des données, réaliser des tableaux et analyser des résultats.</p>
+							</article>
+						</div>
+						<div>
+							<article class="carte">
+								<a href="images/pic03.jpg" target="_blank" class="carte-photo"><img src="images/pic03.jpg" alt="Projet GIMP" /></a>
+								<h3><a href="images/pic03.jpg" target="_blank">Projet GIMP</a></h3>
+								<p>Retouche d'images, création de visuels et découverte des outils de conception graphique.</p>
+							</article>
+						</div>
+					</div>
+					<footer>
+						<p>Pour en savoir plus sur mon parcours, n'hésitez pas à me contacter.</p>
+						<a href="#contact" class="button large scrolly">Me contacter</a>
+					</footer>
+				</div>
+			</article>
+			
+<!-- SAE DINA MADA -->
+<article id="sae" class="wrapper style2">
+    <div class="container">
+
+        <header>
+            <h2>Mon projet SAE – Dina Mada</h2>
+            <p>
+                Découvrez les différentes réalisations de mon projet
+                universitaire consacré à l'association Dina Mada.
+            </p>
+        </header>
+
+        <div class="grille-cartes">
+
+            <!-- IMAGE 1 -->
+            <div>
+                <article class="carte">
+                    <a href="images/lipton1.jpg" target="_blank" class="carte-photo">
+                        <img src="images/lipton1.jpg" alt="Réalisation Dina Mada 1" />
+                    </a>
+                    <h3>Présentation du projet</h3>
+                    <p>Présentation générale de notre projet SAE autour de Dina Mada.</p>
+                </article>
+            </div>
+
+            <!-- IMAGE 2 -->
+            <div>
+                <article class="carte">
+                    <a href="images/lipton2.jpg" target="_blank" class="carte-photo">
+                        <img src="images/lipton2.jpg" alt="Réalisation Dina Mada 2" />
+                    </a>
+                    <h3>Analyse marketing</h3>
+                    <p>Travail d'analyse et réflexion autour de l'association.</p>
+                </article>
+            </div>
+
+            <!-- IMAGE 3 -->
+            <div>
+                <article class="carte">
+                    <a href="images/lipton3.jpg" target="_blank" class="carte-photo">
+                        <img src="images/lipton3.jpg" alt="Réalisation Dina Mada 3" />
+                    </a>
+                    <h3>Création graphique</h3>
+                    <p>Création de supports visuels dans le cadre du projet.</p>
+                </article>
+            </div>
+
+            <!-- IMAGE 4 -->
+            <div>
+                <article class="carte">
+                    <a href="images/lipton4.jpg" target="_blank" class="carte-photo">
+                        <img src="images/lipton4.jpg" alt="Réalisation Dina Mada 4" />
+                    </a>
+                    <h3>Communication</h3>
+                    <p>Présentation des supports et actions de communication.</p>
+                </article>
+            </div>
+
+            <!-- IMAGE 5 -->
+            <div>
+                <article class="carte">
+                    <a href="images/lipton5.jpg" target="_blank" class="carte-photo">
+                        <img src="images/lipton5.jpg" alt="Réalisation Dina Mada 5" />
+                    </a>
+                    <h3>Travaux réalisés</h3>
+                    <p>Illustration des différentes étapes de réalisation.</p>
+                </article>
+            </div>
+
+            <!-- IMAGE 6 -->
+            <div>
+                <article class="carte">
+                    <a href="images/lipton6.jpg" target="_blank" class="carte-photo">
+                        <img src="images/lipton6.jpg" alt="Réalisation Dina Mada 6" />
+                    </a>
+                    <h3>Résultat final</h3>
+                    <p>Présentation du résultat final de notre SAE.</p>
+                </article>
+            </div>
+
+        </div>
+    </div>
+</article>
+
+
+<!-- Voyages -->
+<article id="voyages" class="wrapper style3">
+    <div class="container">
+
+        <header>
+            <h2>Mes voyages & découvertes</h2>
+            <p>
+                Voyager me permet de découvrir de nouvelles cultures, de visiter
+    des lieux emblématiques et de vivre de nouvelles expériences.
+    Voici quelques destinations que j'ai eu l'occasion de découvrir.
+            </p>
+        </header>
+
+        <div class="row">
+
+            <!-- SICILE -->
+            <div class="col-4 col-6-medium col-12-small">
+                <article class="box style2">
+                    <a href="#" class="image featured">
+                        <img src="images/sicile.jpg" alt="Palerme et Cefalù en Sicile" />
+                    </a>
+                    <h3>Sicile – Palerme & Cefalù</h3>
+                    <p>
+                        Un séjour à la découverte de la Sicile, entre les rues animées
+    de Palerme et le charme de Cefalù. J'ai pu profiter de ses
+    paysages, découvrir son patrimoine et apprécier l'ambiance
+    méditerranéenne de ces deux villes.
+                    </p>
+                    <div class="voyage-tags">
+                        <span>Culture</span>
+                        <span>Patrimoine</span>
+                        <span>Méditerranée</span>
+                    </div>
+                </article>
+            </div>
+
+            <!-- MARRAKECH -->
+            <div class="col-4 col-6-medium col-12-small">
+                <article class="box style2">
+                    <a href="#" class="image featured">
+                        <img src="images/marrakech.jpg" alt="Jardin Majorelle à Marrakech" />
+                    </a>
+                    <h3>Marrakech – Culture & Gastronomie</h3>
+                    <p>
+                    Une belle découverte de Marrakech, de ses couleurs et de son
+    ambiance unique. J'ai notamment visité les Jardins Majorelle
+    et découvert la gastronomie locale au restaurant Le Safran.
+                    </p>
+                    <div class="voyage-tags">
+                        <span>Gastronomie</span>
+                        <span>Culture</span>
+                        <span>Découverte</span>
+                    </div>
+                </article>
+            </div>
+
+            <!-- BARCELONE -->
+            <div class="col-4 col-6-medium col-12-small">
+                <article class="box style2">
+                    <a href="#" class="image featured">
+                        <img src="images/barcelone.jpg" alt="Sagrada Família à Barcelone" />
+                    </a>
+                    <h3>Barcelone – Architecture & découverte</h3>
+                    <p>
+                       Une escapade à Barcelone marquée par la visite de la célèbre
+    Sagrada Família. J'ai pu découvrir l'architecture singulière
+    de Gaudí et profiter de l'atmosphère dynamique de la ville.
+                    </p>
+                    <div class="voyage-tags">
+                        <span>Architecture</span>
+                        <span>Art</span>
+                        <span>City trip</span>
+                    </div>
+                </article>
+            </div>
+
+        </div>
+    </div>
+</article>	
+		<!-- Contact -->
+			<article id="contact" class="wrapper style4">
+				<div class="container medium">
+					<header>
+						<h2>Contactez-moi</h2>
+						<p>Pour échanger sur mon parcours, mes projets ou mes expériences.</p>
+					</header>
+					<div class="row">
+						
+<div class="col-12">
+    <p>
+        Vous pouvez me contacter par mail :
+        <a href="mailto:anaisribeiro3255@gmail.com">
+            anaisribeiro3255@gmail.com
+        </a>
+    </p>
+
+    <p>Retrouvez-moi également sur mes réseaux :</p>
+
+    <ul class="social">
+        <li>
+            <a href="https://www.linkedin.com/authwall?trk=bf&trkInfo=AQGF1bv1OOv5LAAAAaIURugocCQhw443PGnwPJ4sxkTgTmPXb3aA-gxMJjSZm8lm2jwROsRTA3OnLJfLs_XPD3vgAvovz-q39eSO4s-agXvKHc9v0S2Aaf_phzF9aVhMICL_t2Y=&original_referer=&sessionRedirect=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fana%25C3%25AFs-ribeiro-b5bb0336a"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="icon brands fa-linkedin-in">
+                <span class="label">LinkedIn</span>
+            </a>
+        </li>
+
+        <li>
+            <a href="https://www.instagram.com/anais_rib/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="icon brands fa-instagram">
+                <span class="label">Instagram</span>
+            </a>
+        </li>
+    </ul>
+
+    <p>
+        Et ici vous trouverez le lien du site de mon amie Lilie :
+        <a href="LIEN_SITE_LILIE" target="_blank">ici</a>
+    </p>
+</div>
+</div>
+<footer>
+						<ul id="copyright">
+							<li>&copy; Anaïs Ribeiro. Tous droits réservés.</li>
+							<li>Template : <a href="https://html5up.net">HTML5 UP</a></li>
+						</ul>
+					</footer>
+				</div>
+			</article>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>

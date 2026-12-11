@@ -1,0 +1,326 @@
+
+/* =========================================
+   PORTFOLIO ANAÏS RIBEIRO
+   Personnalisation du template Miniport
+   ========================================= */
+
+
+/* 1. COULEURS ET STYLE GENERAL */
+
+:root {
+    --rose: #c58b95;
+    --rose-clair: #f5e8ea;
+    --bordeaux: #75434d;
+    --beige: #faf7f4;
+    --blanc: #ffffff;
+    --texte: #4b4143;
+    --gris: #81777a;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--beige);
+    color: var(--texte);
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.8;
+}
+
+
+/* 2. TITRES */
+
+h1, h2, h3, h4 {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--bordeaux);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+h1 {
+    font-size: 2.8em;
+}
+
+h2 {
+    font-size: 2.2em;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 1.3em;
+}
+
+strong {
+    color: var(--bordeaux);
+}
+
+
+/* 3. MENU DE NAVIGATION */
+
+#nav {
+    background-color: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 3px 15px rgba(100, 60, 70, 0.08);
+}
+
+#nav ul li a {
+    color: var(--bordeaux);
+    font-weight: 600;
+    transition: 0.3s;
+    border-radius: 30px;
+}
+
+#nav ul li a:hover {
+    background-color: var(--rose-clair);
+    color: var(--bordeaux);
+}
+
+
+/* 4. SECTIONS DU SITE */
+
+.wrapper.style1 {
+    background-color: var(--beige);
+}
+
+.wrapper.style2 {
+    background-color: var(--rose-clair);
+}
+
+.wrapper.style3 {
+    background-color: var(--beige);
+}
+
+.wrapper.style4 {
+    background-color: var(--bordeaux);
+    color: var(--blanc);
+}
+
+.wrapper.style4 h2,
+.wrapper.style4 h3 {
+    color: var(--blanc);
+}
+
+.wrapper.style4 p {
+    color: #f4e9eb;
+}
+
+
+/* 5. PHOTO DE PRESENTATION */
+
+#top .image img {
+    border-radius: 50%;
+    border: 8px solid var(--blanc);
+    box-shadow: 0 10px 30px rgba(100, 60, 70, 0.15);
+    transition: 0.4s;
+}
+
+#top .image img:hover {
+    transform: scale(1.04);
+}
+
+
+/* 6. BOUTONS */
+
+.button,
+input[type="submit"],
+input[type="reset"] {
+    background-color: var(--rose);
+    color: var(--blanc) !important;
+    border-radius: 35px;
+    border: none;
+    font-weight: 600;
+    box-shadow: 0 5px 15px rgba(150, 90, 105, 0.18);
+    transition: 0.3s;
+}
+
+.button:hover,
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: var(--bordeaux);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(100, 60, 70, 0.2);
+}
+
+
+/* 7. CARTES DE COMPETENCES */
+
+#work .box {
+    background-color: var(--blanc);
+    border-radius: 20px;
+    padding: 35px 25px;
+    box-shadow: 0 8px 25px rgba(100, 60, 70, 0.07);
+    border: 1px solid rgba(197, 139, 149, 0.15);
+    transition: 0.3s;
+}
+
+#work .box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(100, 60, 70, 0.13);
+}
+
+#work .icon.featured {
+    color: var(--rose);
+}
+
+
+/* 8. PORTFOLIO */
+
+#portfolio .box {
+    background-color: var(--blanc);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(100, 60, 70, 0.08);
+    transition: 0.3s;
+    border: 1px solid rgba(197, 139, 149, 0.15);
+}
+
+#portfolio .box:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(100, 60, 70, 0.15);
+}
+
+#portfolio .image.featured {
+    overflow: hidden;
+}
+
+#portfolio .image.featured img {
+    transition: transform 0.4s ease;
+}
+
+#portfolio .box:hover img {
+    transform: scale(1.06);
+}
+
+#portfolio h3 a {
+    color: var(--bordeaux);
+    text-decoration: none;
+}
+
+#portfolio h3 a:hover {
+    color: var(--rose);
+}
+
+#portfolio .box p {
+    color: var(--gris);
+}
+
+
+/* 9. LIENS */
+
+a {
+    color: var(--rose);
+    transition: 0.3s;
+}
+
+a:hover {
+    color: var(--bordeaux);
+}
+
+
+/* 10. CONTACT */
+
+#contact {
+    background: linear-gradient(
+        135deg,
+        #75434d,
+        #986773
+    );
+}
+
+#contact a {
+    color: #f5dce1;
+}
+
+#contact a:hover {
+    color: var(--blanc);
+}
+
+#contact hr {
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+
+/* 11. FORMULAIRE */
+
+#contact input[type="text"],
+#contact input[type="email"],
+#contact textarea {
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 2px solid transparent;
+    border-radius: 12px;
+    color: var(--texte);
+    padding: 15px;
+    transition: 0.3s;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+    border-color: var(--rose);
+    box-shadow: 0 0 0 3px rgba(197, 139, 149, 0.2);
+}
+
+
+/* 12. PIED DE PAGE */
+
+#copyright {
+    color: #f4e9eb;
+    font-size: 0.9em;
+}
+
+#copyright a {
+    color: var(--blanc);
+}
+
+
+/* 13. PETITES ANIMATIONS */
+
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#top header,
+#work header,
+#portfolio header,
+#contact header {
+    animation: apparition 0.8s ease;
+}
+
+
+/* 14. ADAPTATION AUX TELEPHONES */
+
+@media screen and (max-width: 736px) {
+
+    h1 {
+        font-size: 2em;
+    }
+
+    h2 {
+        font-size: 1.7em;
+    }
+
+    #top .image img {
+        max-width: 220px;
+        margin: 0 auto 25px auto;
+    }
+
+    #work .box {
+        padding: 25px 20px;
+    }
+
+    #portfolio .box {
+        margin-bottom: 20px;
+    }
+
+    #nav ul li a {
+        font-size: 0.85em;
+    }
+
+}

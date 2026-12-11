@@ -1,0 +1,578 @@
+
+/* =========================================
+   PORTFOLIO ANAÏS RIBEIRO
+   Personnalisation du template Miniport
+   ========================================= */
+
+
+/* 1. COULEURS ET STYLE GENERAL */
+
+:root {
+    --rose: #c58b95;
+    --rose-clair: #f5e8ea;
+    --bordeaux: #75434d;
+    --beige: #faf7f4;
+    --blanc: #ffffff;
+    --texte: #4b4143;
+    --gris: #81777a;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--beige);
+    color: var(--texte);
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.8;
+}
+
+
+/* 2. TITRES */
+
+h1, h2, h3, h4 {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--bordeaux);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+h1 {
+    font-size: 2.8em;
+}
+
+h2 {
+    font-size: 2.2em;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 1.3em;
+}
+
+strong {
+    color: var(--bordeaux);
+}
+
+
+/* 3. MENU DE NAVIGATION */
+
+#nav {
+    background-color: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 3px 15px rgba(100, 60, 70, 0.08);
+}
+
+#nav ul li a {
+    color: var(--bordeaux);
+    font-weight: 600;
+    transition: 0.3s;
+    border-radius: 30px;
+}
+
+#nav ul li a:hover {
+    background-color: var(--rose-clair);
+    color: var(--bordeaux);
+}
+
+
+/* 4. SECTIONS DU SITE */
+
+.wrapper.style1 {
+    background-color: var(--beige);
+}
+
+.wrapper.style2 {
+    background-color: var(--rose-clair);
+}
+
+.wrapper.style3 {
+    background-color: var(--beige);
+}
+
+.wrapper.style4 {
+    background-color: var(--bordeaux);
+    color: var(--blanc);
+}
+
+.wrapper.style4 h2,
+.wrapper.style4 h3 {
+    color: var(--blanc);
+}
+
+.wrapper.style4 p {
+    color: #f4e9eb;
+}
+
+
+/* 5. PHOTO DE PRESENTATION */
+
+#top .image img {
+    border-radius: 50%;
+    border: 8px solid var(--blanc);
+    box-shadow: 0 10px 30px rgba(100, 60, 70, 0.15);
+    transition: 0.4s;
+}
+
+#top .image img:hover {
+    transform: scale(1.04);
+}
+
+
+/* 6. BOUTONS */
+
+.button,
+input[type="submit"],
+input[type="reset"] {
+    background-color: var(--rose);
+    color: var(--blanc) !important;
+    border-radius: 35px;
+    border: none;
+    font-weight: 600;
+    box-shadow: 0 5px 15px rgba(150, 90, 105, 0.18);
+    transition: 0.3s;
+}
+
+.button:hover,
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: var(--bordeaux);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(100, 60, 70, 0.2);
+}
+
+
+/* 7. CARTES DE COMPETENCES */
+
+#work .box {
+    background-color: var(--blanc);
+    border-radius: 20px;
+    padding: 35px 25px;
+    box-shadow: 0 8px 25px rgba(100, 60, 70, 0.07);
+    border: 1px solid rgba(197, 139, 149, 0.15);
+    transition: 0.3s;
+}
+
+#work .box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(100, 60, 70, 0.13);
+}
+
+#work .icon.featured {
+    color: var(--rose);
+}
+
+
+
+/* =========================================
+   PORTFOLIO - CAPTURES D'ECRAN
+   ========================================= */
+
+/* CARTE */
+#portfolio .box {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 18px;
+    padding: 0 !important;
+}
+
+/* ZONE ROSE DES IMAGES */
+
+#portfolio .image.featured {
+    position: relative;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+
+    width: 100% !important;
+    height: 240px !important;
+    min-height: 240px;
+
+    box-sizing: border-box !important;
+    margin: 0 !important;
+    padding: 15px !important;
+
+    background: transparent !important;
+
+    border: none !important;
+    border-radius: 18px 18px 0 0 !important;
+    box-shadow: none !important;
+
+    overflow: hidden !important;
+    flex-shrink: 0;
+}
+
+
+/* SUPPRESSION DES STYLES DU THÈME */
+#portfolio .image.featured::before,
+#portfolio .image.featured::after {
+    display: none !important;
+    content: none !important;
+}
+
+/* IMAGE : AUCUN CADRE BLANC */
+#portfolio .image.featured img {
+    display: block !important;
+
+    position: relative;
+    width: 100% !important;
+    height: 100% !important;
+
+    max-width: 100% !important;
+    max-height: 100% !important;
+
+    object-fit: contain !important;
+    object-position: 50% 50% !important;
+transform-origin: center center;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    outline: none !important;
+
+    transition: transform 0.4s ease;
+}
+
+/* EFFET DE ZOOM */
+#portfolio .box:hover .image.featured img {
+    transform: scale(1.04);
+}
+
+/* ZONE DE TEXTE */
+#portfolio .box > :not(.image.featured) {
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+/* PARAGRAPHES */
+#portfolio .box p {
+    flex-grow: 1;
+    overflow-wrap: break-word;
+}
+
+
+
+/* Titres */
+#portfolio h3 {
+    color: var(--bordeaux);
+    padding: 20px 15px 5px;
+    margin: 0;
+}
+
+#portfolio h3 a {
+    color: var(--bordeaux);
+    text-decoration: none;
+}
+
+#portfolio h3 a:hover {
+    color: var(--rose);
+}
+
+/* Descriptions */
+#portfolio .box p {
+    color: var(--gris);
+    padding: 5px 20px 20px;
+    margin-bottom: 0;
+    flex-grow: 1;
+}
+
+/* Adaptation téléphone */
+@media screen and (max-width: 736px) {
+
+    #portfolio .row > div {
+        margin-bottom: 20px;
+    }
+
+    #portfolio .image.featured {
+        height: 220px;
+    }
+
+    #portfolio .box {
+        margin-bottom: 0;
+    }
+}
+/* 9. LIENS */
+
+a {
+    color: var(--rose);
+    transition: 0.3s;
+}
+
+a:hover {
+    color: var(--bordeaux);
+}
+
+
+/* 10. CONTACT */
+
+#contact {
+    background: linear-gradient(
+        135deg,
+        #75434d,
+        #986773
+    );
+}
+
+#contact a {
+    color: #f5dce1;
+}
+
+#contact a:hover {
+    color: var(--blanc);
+}
+
+#contact hr {
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+
+/* 11. FORMULAIRE */
+
+#contact input[type="text"],
+#contact input[type="email"],
+#contact textarea {
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 2px solid transparent;
+    border-radius: 12px;
+    color: var(--texte);
+    padding: 15px;
+    transition: 0.3s;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+    border-color: var(--rose);
+    box-shadow: 0 0 0 3px rgba(197, 139, 149, 0.2);
+}
+
+
+/* 12. PIED DE PAGE */
+
+#copyright {
+    color: #f4e9eb;
+    font-size: 0.9em;
+}
+
+#copyright a {
+    color: var(--blanc);
+}
+
+
+/* 13. PETITES ANIMATIONS */
+
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#top header,
+#work header,
+#portfolio header,
+#contact header {
+    animation: apparition 0.8s ease;
+}
+
+
+/* 14. ADAPTATION AUX TELEPHONES */
+
+@media screen and (max-width: 736px) {
+
+    h1 {
+        font-size: 2em;
+    }
+
+    h2 {
+        font-size: 1.7em;
+    }
+
+    #top .image img {
+        max-width: 220px;
+        margin: 0 auto 25px auto;
+    }
+
+    #work .box {
+        padding: 25px 20px;
+    }
+
+    #portfolio .box {
+        margin-bottom: 20px;
+    }
+
+    #nav ul li a {
+        font-size: 0.85em;
+    }
+
+}
+
+/* =========================================
+   15. VOYAGES
+   ========================================= */
+
+/* Style des cartes de voyage */
+#voyages .box {
+    background-color: var(--blanc);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(100, 60, 70, 0.08);
+    transition: 0.3s;
+    border: 1px solid rgba(197, 139, 149, 0.15);
+    height: 100%;
+}
+
+/* Effet au survol des cartes */
+#voyages .box:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(100, 60, 70, 0.15);
+}
+
+/* Images des voyages */
+#voyages .image.featured {
+    display: block;
+    overflow: hidden;
+    border-radius: 18px 18px 0 0;
+}
+
+#voyages .image.featured img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* Zoom de l'image au survol */
+#voyages .box:hover img {
+    transform: scale(1.06);
+}
+
+/* Titres des cartes */
+#voyages h3 {
+    color: var(--bordeaux);
+}
+
+/* Paragraphes */
+#voyages .box p {
+    color: var(--gris);
+}
+
+/* Étiquettes des voyages */
+#voyages .voyage-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+#voyages .voyage-tags span {
+    background-color: var(--rose-clair);
+    color: var(--bordeaux);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8em;
+    font-weight: 600;
+}
+
+/* Animation du titre */
+#voyages header {
+    animation: apparition 0.8s ease;
+}
+
+/* Adaptation aux téléphones */
+@media screen and (max-width: 736px) {
+    #voyages .box {
+        margin-bottom: 20px;
+    }
+
+    #voyages .image.featured img {
+        height: 220px;
+    }
+}
+
+/* =========================================
+   SAE LIPTON - GALERIE PHOTOS
+   ========================================= */
+
+#sae .box {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 18px;
+    padding: 0 !important;
+}
+
+/* Conteneur des images */
+#sae .image.featured {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+
+    width: 100% !important;
+    height: 240px !important;
+    min-height: 240px;
+
+    box-sizing: border-box;
+    margin: 0 !important;
+    padding: 15px !important;
+
+    background: transparent !important;
+
+    overflow: hidden !important;
+    border: none !important;
+    box-shadow: none !important;
+
+    flex-shrink: 0;
+}
+
+/* Images */
+#sae .image.featured img {
+    display: block !important;
+
+    width: 94% !important;
+    height: 94% !important;
+
+    max-width: 100% !important;
+    max-height: 100% !important;
+
+    object-fit: contain !important;
+    object-position: center center !important;
+
+    margin: auto !important;
+    padding: 0 !important;
+
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+
+    transition: transform 0.4s ease;
+}
+
+/* Zoom au survol */
+#sae .box:hover .image.featured img {
+    transform: scale(1.04);
+}
+
+/* Textes */
+#sae .box h3 {
+    padding: 0 15px;
+}
+
+#sae .box p {
+    padding: 0 15px 15px;
+    flex-grow: 1;
+}
